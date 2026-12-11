@@ -1,10 +1,4 @@
 ```bash
-root@local:~# access system
-warning: 𝖛𝖔́𝖘 𝖖𝖚𝖊 𝖊𝖓𝖙𝖗𝖆𝖎𝖘, 𝖆𝖇𝖆𝖓𝖉𝖔𝖓𝖆𝖎 𝖙𝖔𝖉𝖆 𝖊𝖘𝖕𝖊𝖗𝖆𝖓𝖈̧𝖆;
-
-root@local:~# whoami
-gabriel
-
 root@local:~# ls
 projects/  studies/  unknown/
 
